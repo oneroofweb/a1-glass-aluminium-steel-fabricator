@@ -362,10 +362,15 @@ textarea:focus-visible {
 }
 
 .hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 0.5rem;
+}
+
+.hero-actions .btn-accent,
+.hero-actions .btn-frame {
+  width: 100%;
+  padding: 0.5rem 0.625rem;
 }
 
 .hero-bottom-row {
@@ -776,6 +781,15 @@ textarea:focus-visible {
 
 .work-modal-footer {
   border-top: 1px solid var(--line-color);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.work-modal-footer > * {
+  margin: 0;
+  width: 100%;
+  padding: 0.5rem 0.625rem;
 }
 
 .work-modal-img {
@@ -1010,8 +1024,26 @@ select.arch-input::picker-icon {
   }
 
   .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 0.75rem;
+  }
+
+  .hero-actions .btn-accent,
+  .hero-actions .btn-frame {
+    width: auto;
+    padding: 0.625rem 1.25rem;
+  }
+
+  .work-modal-footer {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .work-modal-footer > * {
+    width: auto;
+    padding: 0.625rem 1.25rem;
   }
 
   .hero-bottom-row {
