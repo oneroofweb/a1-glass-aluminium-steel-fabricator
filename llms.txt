@@ -1,0 +1,25 @@
+# A One Glass Aluminium Steel Fabricator
+
+> Fabrication, glass fitting, steel railing, cladding, and modular interior workshop in Harihar Nagar, Kamta, Lucknow.
+
+## Verified Contact Details (NAP)
+- Name: A One Glass Aluminium Steel Fabricator
+- Address: Kishori Lal Chauraha, opp. Ganpati Dry Cleaners, Harihar Nagar, Kamta, Lucknow, Uttar Pradesh 226016
+- Phone & WhatsApp: +91 86042 02257
+- Hours: 10AM - 09PM
+- Service Area: Harihar Nagar, Kamta, and across Lucknow, Uttar Pradesh
+
+## Core Services
+- Aluminium & Glass Work: Aluminium Windows & Doors, Sliding Windows & Doors, Glass Partition, Toughened Glass (10-12 MM), Glazing Glass, Aluminium Kitchen & Wardrobe
+- Steel & Iron Work: Steel Railing, Iron Gates, Iron Grills, Iron Railings
+- WPC & PVC Doors: WPC Doors, PVC Doors, Bathroom PVC Doors, Door Frames
+- Interior & Exterior Work: ACP Sheet, HPL Sheet, PVC Wall Panels, Decorative Wall Panels, Exterior Elevation, Shop & Office Interior
+- Modular Kitchen & Furniture: Modular Kitchen, Modular Wardrobe, Custom Furniture, Storage & Cabinet Work, Interior Furniture, Glass Profile Railing
+
+## Key Sections
+- Home & Workshop Details: index.html#top
+- Services Catalog: index.html#services
+- Workshop Process: index.html#process
+- Work Showcase: index.html#work
+- Contact & Estimate Request: index.html#contact
+- Full Details for AI Search: llms-full.txt
