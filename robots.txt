@@ -22,5 +22,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-# Update with your live HTTPS domain when deployed:
-# Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://a1-glass-aluminium-steel-fabricator.vercel.app/sitemap.xml
